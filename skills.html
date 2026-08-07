@@ -72,7 +72,7 @@
         <div class="panel you copyblock">
           <span class="label">SKILL.md — copy, edit, zip the folder, upload</span>
           <p class="prompt-text">---
-name: Smith-worksheet-style
+name: smith-worksheet-style
 description: Use whenever creating or reformatting any student-facing handout, worksheet, guided notes, or reading for Ms. Smith's 7th grade social studies classes. Applies her required house format and reading-level defaults. Always use for worksheet requests, even quick ones.
 ---
 
@@ -92,7 +92,7 @@ When creating any student-facing document:
         </div>
         <div class="panel claude">
           <span class="label">What changes</span>
-          <p>From now on, any request that smells like a worksheet — in any chat, or across a whole folder in Cowork — comes out in her format at the right tier, without her saying a word about formatting. Drop her actual Word template into an <code>assets/</code> folder inside the skill and Claude builds on the real file.</p>
+          <p>From now on, any request that smells like a worksheet — in any chat, or across a whole folder in Cowork — comes out in your format at the right tier, without your saying a word about formatting. Drop your actual Word template into an <code>assets/</code> folder inside the skill and Claude builds on the real file.</p>
         </div>
       </div>
     </div>
@@ -129,7 +129,7 @@ When creating any student-facing document:
     <h2>Steal from the pros</h2>
     <div class="resource">
       <h4><a href="https://github.com/anthropics/k12-teacher-skills" target="_blank" rel="noopener">anthropics/k12-teacher-skills — the official teacher skills, open source</a></h4>
-      <p>The lesson-planning and differentiation skills that ship with Claude for Teachers (already active on her account), co-developed with Learning Commons and tested with real teachers. The differentiation skill's approach — tiered below/at/above-proficiency versions that keep core content constant — is the reference implementation for any skill you write. Includes evaluation rubrics showing how Anthropic tests whether a skill actually works.</p>
+      <p>The lesson-planning and differentiation skills that ship with Claude for Teachers (already active on your account), co-developed with Learning Commons and tested with real teachers. The differentiation skill's approach — tiered below/at/above-proficiency versions that keep core content constant — is the reference implementation for any skill you write. Includes evaluation rubrics showing how Anthropic tests whether a skill actually works.</p>
       <span class="meta">GitHub · Apache-2.0</span>
     </div>
     <div class="resource">
@@ -142,6 +142,55 @@ When creating any student-facing document:
       <p>Anthropic's open skill collection, including the document skills and the skill-creator. Browse the <code>template/</code> folder for a clean starting skeleton.</p>
       <span class="meta">GitHub</span>
     </div>
+
+    <hr>
+
+    <h2 id="repo">Keep your skills (and prompts) in a git repo</h2>
+    <div class="split">
+      <div>
+        <p><strong>Yes — version them.</strong> Skills are exactly the kind of thing that quietly evolves: you'll tweak the description, adjust a tier definition, swap the template. A free private GitHub repository gives you history ("what did this say before I broke it?"), a backup, and a way to share a skill with a colleague by sending one link. A sensible layout:</p>
+        <div class="panel note"><span class="label">Repo layout</span>
+        <p class="prompt-text">my-teaching-kit/
+  skills/
+    worksheet-style/
+      SKILL.md
+      assets/worksheet-template.docx
+    review-set-generator/
+      SKILL.md
+  prompts/          ← your personal Prompt Shelf, one .md per prompt
+  project-instructions/
+    classroom-project.md
+  templates/</p>
+        </div>
+        <p>You don't need to know git to benefit: Claude Code will happily do the committing ("save today's changes with a sensible message"), or GitHub's web upload works fine at this scale.</p>
+      </div>
+      <div>
+        <h4>How the repo meets each interface</h4>
+        <p>The honest wrinkle: only Claude Code reads skills straight from folders. The others take uploads:</p>
+        <ul>
+          <li><strong>claude.ai + desktop app + Cowork:</strong> skills arrive as a ZIP at Customize → Skills, and updating means re-uploading. So the repo is your <em>source of truth</em>; when a skill changes, zip its folder and re-upload — or just tell Claude Code "package the worksheet skill and remind me to upload it." Skills uploaded once work across chat, Cowork, and the desktop app on the same account.</li>
+          <li><strong>Claude Code:</strong> reads skills directly from the repo (drop them in <code>.claude/skills/</code> or install as a plugin, the way <a href="https://github.com/anthropics/k12-teacher-skills" target="_blank" rel="noopener">anthropics/k12-teacher-skills</a> does). No zipping.</li>
+        </ul>
+        <p class="small">This upload step is friction Anthropic will likely smooth out; until then, repo → zip → upload is a two-minute ritual per skill change.</p>
+      </div>
+    </div>
+
+    <hr>
+
+    <h2 id="desk">Set up your desk: recommended Windows software</h2>
+    <p class="narrow">SKILL.md files are just Markdown — plain text with light formatting — so the right editor makes them pleasant. Windows has a built-in package manager called <strong>winget</strong> that installs software from the command line, no download-site roulette: open the <strong>Terminal</strong> app (search "Terminal" in the Start menu) and paste an install line.</p>
+
+    <div class="table-scroll">
+    <table>
+      <tr><th>Tool</th><th>Why</th><th>Install (paste into Terminal)</th></tr>
+      <tr><td><strong>Claude Desktop</strong></td><td>The app itself — Cowork, skill screen-recording, file access live here.</td><td><code>winget install Anthropic.Claude</code></td></tr>
+      <tr><td><strong>VS Code</strong></td><td>The editor to use for SKILL.md: free, and its Markdown preview renders side-by-side with the raw text (open a .md file, press <strong>Ctrl+K&nbsp;V</strong>). Also where Claude Code plugs in if you ever want it in an editor.</td><td><code>winget install Microsoft.VisualStudioCode</code></td></tr>
+      <tr><td><strong>Git</strong></td><td>Version control for the skills repo (Claude Code drives it for you).</td><td><code>winget install Git.Git</code></td></tr>
+      <tr><td><strong>Obsidian</strong> <span class="chip level">optional</span></td><td>If you'd rather keep your prompt collection as linked notes than as repo files — free, local Markdown, gentler than VS Code for pure writing.</td><td><code>winget install Obsidian.Obsidian</code></td></tr>
+      <tr><td><strong>7-Zip</strong> <span class="chip level">optional</span></td><td>Right-click zipping for skill folders (Windows' built-in "Compress to ZIP" also works).</td><td><code>winget install 7zip.7zip</code></td></tr>
+    </table>
+    </div>
+    <p class="small">Winget basics: <code>winget search &lt;name&gt;</code> finds a package and its exact ID, <code>winget install &lt;ID&gt;</code> installs it, <code>winget upgrade --all</code> updates everything you've installed this way. If an ID above ever changes, <code>winget search claude</code> (etc.) finds the current one.</p>
 
     <h3>Five skills worth building first</h3>
     <div class="table-scroll">
