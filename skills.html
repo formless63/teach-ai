@@ -186,12 +186,15 @@ When creating any student-facing document:
       <tr><td><strong>Claude Desktop</strong></td><td>The app itself — Cowork, skill screen-recording, file access live here.</td><td><code>winget install Anthropic.Claude</code></td></tr>
       <tr><td><strong>VS Code</strong></td><td>The editor to use for SKILL.md: free, and its Markdown preview renders side-by-side with the raw text (open a .md file, press <strong>Ctrl+K&nbsp;V</strong>). Also where Claude Code plugs in if you ever want it in an editor.</td><td><code>winget install Microsoft.VisualStudioCode</code></td></tr>
       <tr><td><strong>Git</strong></td><td>Version control for the skills repo (Claude Code drives it for you).</td><td><code>winget install Git.Git</code></td></tr>
-      <tr><td><strong>Zettlr</strong> <span class="chip level">optional</span></td><td>If you'd rather keep your prompt collection as notes than repo files: fully open-source, plain .md folders on disk, live-rendered editing, and the best YAML-frontmatter handling of any notes app — exactly what SKILL.md files are made of.</td><td><code>winget install Zettlr.Zettlr</code></td></tr>
       <tr><td><strong>7-Zip</strong> <span class="chip level">optional</span></td><td>Right-click zipping for skill folders (Windows' built-in "Compress to ZIP" also works).</td><td><code>winget install 7zip.7zip</code></td></tr>
     </table>
     </div>
     <p class="small">Winget basics: <code>winget search &lt;name&gt;</code> finds a package and its exact ID, <code>winget install &lt;ID&gt;</code> installs it, <code>winget upgrade --all</code> updates everything you've installed this way. If an ID above ever changes, <code>winget search claude</code> (etc.) finds the current one.</p>
-    <p class="small">Why not the ever-popular Obsidian? It's excellent but closed-source; Zettlr does this job in fully open software. And if you'd rather have notes live on the home server and just use a browser, <a href="https://silverbullet.md" target="_blank" rel="noopener">SilverBullet</a> (one Docker container, plain .md files, frontmatter preserved verbatim) is the standout self-hosted option as of August 2026 — files sync inherently because the server is the source of truth.</p>
+
+    <div class="callout">
+      <h4>Why VS Code for the editor, and not Typora / MarkText / a "markdown app"?</h4>
+      <p>For SKILL.md specifically, the requirements are: see the <em>raw</em> text and the rendered version side by side, never have the YAML frontmatter silently reformatted, and stay maintained and trustworthy. VS Code checks all three for free (Ctrl+K&nbsp;V splits raw and preview) — and it's where Claude Code plugs in if you ever want that. The popular alternatives each miss one: <strong>Typora</strong> is lovely but paid and WYSIWYG-only — it hides the raw text that skills are made of; <strong>MarkText</strong> is the beloved free option but sat unmaintained for four years and its 2026 revival is only months old with unsigned installers; <strong>Marp</strong> isn't an editor at all — it turns Markdown into slide decks (a fun tool in its own right, just a different job). Browse the whole landscape at <a href="https://github.com/mundimark/awesome-markdown-editors" target="_blank" rel="noopener">awesome-markdown-editors</a> if you like — but the boring answer holds. <span class="chip level">As of Aug 2026</span></p>
+    </div>
 
     <h3>Five skills worth building first</h3>
     <div class="table-scroll">

@@ -144,7 +144,7 @@
       <div>
         <div class="callout">
           <h4>Where the Claude-specific stuff lives</h4>
-          <p>Skills, your prompt collection, SKILL.md files, and worksheet templates deserve better than a Drive folder — they're versioned, evolving text files, which is exactly what a git repository is for. See <a href="skills.html#repo">keeping a skills repo</a> on the Durable Skills page for the simple setup. If a full personal knowledge base ever feels worth it, the best self-hosted fit (as of Aug 2026) is <a href="https://silverbullet.md" target="_blank" rel="noopener">SilverBullet</a> — one Docker container on the home server, plain Markdown files, works in any browser; <a href="skills.html#desk">Zettlr</a> is the desktop-app equivalent. But honestly, Drive + Projects + a skills repo covers a teacher's needs, and adding platforms costs more attention than it saves.</p>
+          <p>Skills, your prompt collection, SKILL.md files, and worksheet templates deserve better than a Drive folder — they're versioned, evolving text files, which is exactly what a git repository is for. See <a href="skills.html#repo">keeping a skills repo</a> on the Durable Skills page for the simple setup. Drive + Projects + a skills repo covers a teacher's needs; anything fancier belongs in the <a href="#expert">expert tier below</a>, and only when you're ready for it.</p>
         </div>
         <div class="callout teal">
           <h4>A school-account caution</h4>
@@ -152,6 +152,46 @@
         </div>
       </div>
     </div>
+
+    <hr>
+
+    <h2 id="expert">Expert tier — read this later, not first</h2>
+    <p class="narrow">Everything below is optional depth. If Drive + Projects is working, skip this section without guilt — come back when (if!) you start wanting your knowledge and tools more unified.</p>
+
+    <h3>Personal knowledge management, the idea</h3>
+    <div class="split">
+      <div>
+        <p><strong>PKM</strong> is the practice of keeping everything you know and reuse — notes, prompts, unit ideas, reference material — in one linked, searchable system instead of scattered across apps. When people go down this road, the systems they build come in three shapes:</p>
+        <ul>
+          <li><strong>Desktop-first:</strong> plain files (usually Markdown) in folders on your computer; an app renders and links them. Simplest, most private; syncing between devices is your problem.</li>
+          <li><strong>Sync-based:</strong> an app plus its cloud service keeps every device current. Easiest day-to-day; you're renting the roof over your notes.</li>
+          <li><strong>Self-hosted:</strong> the knowledge base runs as a service on hardware you (or a certain spouse) control, and every device is just a client in a browser. Most powerful and most yours — and someone has to be the sysadmin.</li>
+        </ul>
+      </div>
+      <div>
+        <p><strong>The advanced play: GitHub as the content store.</strong> Since you'll already have a skills repo, one elegant path is letting that repo <em>become</em> the knowledge base: everything is Markdown in one versioned place, edited in VS Code or by Claude Code ("file this idea under unit-ideas and commit it"), searchable by Claude, with full history for free. PKM apps can then be viewers over the repo rather than owners of your content. The deeper principle, whatever tooling you pick: <strong>keep your content in plain, portable files and let apps come and go.</strong></p>
+        <p class="small">Deliberately no app recommendations here — the right choice depends on which shape you want, and choosing a shape is the actual decision. When you reach that point, evaluate whatever's current with your resident sysadmin.</p>
+      </div>
+    </div>
+
+    <h3>Self-hosted tools for teachers</h3>
+    <p class="narrow">Experienced in hosting your own tools, interested in trying — or (hint! hint!) married to someone who enjoys doing that as a hobby? There's a free, open-source, run-it-yourself option for most pieces of the teacher puzzle. No setup details here — just the categories and the standout picks to hand your sysadmin. <span class="chip level">As of Aug 2026</span></p>
+
+    <div class="table-scroll">
+    <table>
+      <tr><th>Puzzle piece</th><th>Top free / open-source picks</th></tr>
+      <tr><td><strong>Files &amp; docs, your own "Drive"</strong></td><td><a href="https://nextcloud.com/" target="_blank" rel="noopener">Nextcloud</a> (the everything-server: files, docs, calendar) · <a href="https://syncthing.net/" target="_blank" rel="noopener">Syncthing</a> (pure folder sync between devices, no server UI)</td></tr>
+      <tr><td><strong>Notes &amp; personal wiki</strong></td><td><a href="https://silverbullet.md/" target="_blank" rel="noopener">SilverBullet</a> (plain Markdown, one container) · <a href="https://www.getoutline.com/" target="_blank" rel="noopener">Outline</a> (polished team-style wiki) · <a href="https://docmost.com/" target="_blank" rel="noopener">Docmost</a> (Notion-ish)</td></tr>
+      <tr><td><strong>Flashcards &amp; spaced repetition</strong></td><td><a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a> with its self-hostable sync server — the gold standard; Claude generates the card decks</td></tr>
+      <tr><td><strong>Live quiz games</strong></td><td><a href="https://classquiz.de/" target="_blank" rel="noopener">ClassQuiz</a> — open-source Kahoot-style play, imports question sets</td></tr>
+      <tr><td><strong>Forms, surveys &amp; exit tickets</strong></td><td><a href="https://formbricks.com/" target="_blank" rel="noopener">Formbricks</a> (modern) · <a href="https://www.limesurvey.org/" target="_blank" rel="noopener">LimeSurvey</a> (venerable, does everything)</td></tr>
+      <tr><td><strong>Whiteboard &amp; diagrams</strong></td><td><a href="https://excalidraw.com/" target="_blank" rel="noopener">Excalidraw</a> (sketchy, delightful) · <a href="https://www.drawio.com/" target="_blank" rel="noopener">draw.io</a> (structured diagrams)</td></tr>
+      <tr><td><strong>Class website / newsletter</strong></td><td><a href="https://wordpress.org/" target="_blank" rel="noopener">WordPress</a> · <a href="https://ghost.org/" target="_blank" rel="noopener">Ghost</a> — though a Claude-Code-built static site (like this one) is free to host and simpler</td></tr>
+      <tr><td><strong>Resource bookmarks &amp; article archive</strong></td><td><a href="https://linkwarden.app/" target="_blank" rel="noopener">Linkwarden</a> (bookmarks with full-page archives) · <a href="https://wallabag.org/" target="_blank" rel="noopener">Wallabag</a> (read-it-later)</td></tr>
+      <tr><td><strong>Planning &amp; task boards</strong></td><td><a href="https://vikunja.io/" target="_blank" rel="noopener">Vikunja</a> · <a href="https://planka.app/" target="_blank" rel="noopener">Planka</a> (Trello-style)</td></tr>
+    </table>
+    </div>
+    <p class="small">One more for the truly adventurous: self-hosted AI chat front-ends like <a href="https://librechat.ai/" target="_blank" rel="noopener">LibreChat</a> can talk to Claude through Anthropic's API — but note that's metered API billing, separate from the Claude for Teachers subscription, so it's a tinkerer's path, not a money-saver.</p>
 
     <div class="btn-row">
       <a class="btn" href="prompts.html">Grab prompts from the Shelf →</a>
