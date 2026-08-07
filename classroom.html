@@ -89,6 +89,27 @@
     </div>
     <p class="small">All nine Claude for Teachers partners (including these three) connect to Claude via MCP — details in the <a href="https://www.anthropic.com/news/claude-for-teachers" target="_blank" rel="noopener">official announcement</a>.</p>
 
+    <h2 id="canva">Canva + Claude — and what MCP actually is</h2>
+    <div class="split">
+      <div>
+        <p>Your school provides Canva, and there's a real integration here. The <a href="https://claude.com/connectors/canva" target="_blank" rel="noopener">Canva connector</a> (built by Canva) lets Claude <strong>search your existing designs, create new ones from a conversation, autofill branded templates with your data, resize, and export as PDF or images</strong> — so "turn this unit outline into a Canva presentation" is a supported workflow, not a demo trick. It even ships with bundled skills like Branded Presentation and Design Translation. Enabling it is Settings → Connectors → Canva → sign in with your Canva account (<a href="https://www.canva.com/help/mcp-agent-setup/" target="_blank" rel="noopener">Canva's setup guide</a>).</p>
+        <div class="callout gold">
+          <h4>The school-account fine print</h4>
+          <p>Canva's docs list the AI connector as available on Pro, Teams, Business, and Nonprofit plans — <strong>Canva for Education isn't on that list</strong>, and on school plans an admin controls whether the connector can be enabled at all. Meanwhile, Claude for Teachers ships its own Canva Education integration among its nine partner connectors. Practical translation: try the connector from your teacher account; if it's not available, that's an admin toggle or plan gap, not something you did wrong — and the Claude for Teachers partner integration may cover you anyway. <span class="chip level">As of Aug 2026</span></p>
+        </div>
+      </div>
+      <div>
+        <h4>MCP, in one paragraph</h4>
+        <p><strong>MCP (Model Context Protocol)</strong> is the plug standard that lets Claude talk to other apps — think USB for AI. Each "connector" is an MCP server some company runs; you authorize it once with your login, and Claude gains that app's abilities (with per-action approval). The Canva connector, the Google Drive connector, and all nine Claude for Teachers partner integrations are the same mechanism.</p>
+        <h4>What else the directory unlocks</h4>
+        <p>The <a href="https://claude.com/connectors" target="_blank" rel="noopener">public directory</a> has ~400 connectors with an Education category. Teacher-relevant highlights: the first-party <strong>Google trio</strong> (Drive, Gmail — search and draft, Calendar — full scheduling), <strong>Learning Commons</strong> (standards for all 50 states, included with Claude for Teachers), <strong>Diffit, Brisk, Coteach, Eedi</strong>, plus general workhorses like Microsoft 365 and Zapier. (No Kahoot/Quizlet/YouTube connectors exist — use the <a href="review.html">file-import route</a> for the game platforms.)</p>
+        <div class="callout teal">
+          <h4>Connector safety, briefly</h4>
+          <p>Anthropic's own guidance: only connect services you trust and actually need — a malicious connector can carry hidden instructions, and connected apps process your data on their own infrastructure. Stick to the big-name connectors above and you're fine; treat random third-party ones the way you'd treat an unknown browser extension. <a href="https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities" target="_blank" rel="noopener">Official guidance</a>.</p>
+        </div>
+      </div>
+    </div>
+
     <h2>Classroom-native moves worth knowing</h2>
     <ul class="narrow">
       <li><strong>Reuse post</strong> — anything you perfect this year is one click to repost next year. Pair with Claude's "update this for the new dates/standards" and your best units compound.</li>
@@ -123,7 +144,7 @@
       <div>
         <div class="callout">
           <h4>Where the Claude-specific stuff lives</h4>
-          <p>Skills, your prompt collection, SKILL.md files, and worksheet templates deserve better than a Drive folder — they're versioned, evolving text files, which is exactly what a git repository is for. See <a href="skills.html#repo">keeping a skills repo</a> on the Durable Skills page for the simple setup. If a full personal knowledge base ever feels worth it, free self-hosted options like <a href="https://affine.pro/" target="_blank" rel="noopener">AFFiNE</a> or <a href="https://www.getoutline.com/" target="_blank" rel="noopener">Outline</a> exist (a handy household sysadmin could spin one up) — but honestly, Drive + Projects + a skills repo covers a teacher's needs, and adding platforms costs more attention than it saves.</p>
+          <p>Skills, your prompt collection, SKILL.md files, and worksheet templates deserve better than a Drive folder — they're versioned, evolving text files, which is exactly what a git repository is for. See <a href="skills.html#repo">keeping a skills repo</a> on the Durable Skills page for the simple setup. If a full personal knowledge base ever feels worth it, the best self-hosted fit (as of Aug 2026) is <a href="https://silverbullet.md" target="_blank" rel="noopener">SilverBullet</a> — one Docker container on the home server, plain Markdown files, works in any browser; <a href="skills.html#desk">Zettlr</a> is the desktop-app equivalent. But honestly, Drive + Projects + a skills repo covers a teacher's needs, and adding platforms costs more attention than it saves.</p>
         </div>
         <div class="callout teal">
           <h4>A school-account caution</h4>
