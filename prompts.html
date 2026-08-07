@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Prompt Shelf — Teach + AI</title>
+<meta name="description" content="A copy-paste library of teacher-tested Claude prompts: lesson planning, differentiation, ELL supports, parent communication, feedback and rubrics, review games, and data analysis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍎</text></svg>">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Teach<span class="spark"> + </span>AI</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="site-nav" id="nav">
+      <a href="start.html">Start Here</a>
+      <a href="index.html#pathways">Pathways</a>
+      <a href="prompts.html" aria-current="page">Prompts</a>
+      <a href="tools.html">Toolbox</a>
+      <a href="library.html">Resource Library</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    <span class="kicker">The Prompt Shelf</span>
+    <h1>Copy, paste, adjust, go</h1>
+    <p class="lede">Every prompt below has a one-click <strong>COPY</strong> button. Bracketed [PLACEHOLDERS] are yours to fill. These assume you work inside a <a href="tools.html#projects">Classroom Project</a> — if you don't yet, add a line about grade, subject, and reading levels to any prompt.</p>
+    <p class="small">Jump to: <a href="#frameworks">How to prompt</a> · <a href="#planning">Planning</a> · <a href="#tickets">Warm-ups &amp; exit tickets</a> · <a href="#diff">Differentiation</a> · <a href="#ell">Multilingual learners</a> · <a href="#sources-p">Primary sources</a> · <a href="#review-p">Review</a> · <a href="#parents">Parent communication</a> · <a href="#feedback">Feedback &amp; rubrics</a> · <a href="#data">Class data</a> · <a href="#meta">Meta-moves</a></p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+
+    <!-- ============ FRAMEWORKS ============ -->
+    <h2 id="frameworks">First: the two frameworks teacher PD actually teaches</h2>
+    <div class="split">
+      <div>
+        <h4>The Five S's (AI for Education)</h4>
+        <p>The most institutionally adopted framework: <strong>Set the scene</strong> (who you are, who it's for) · <strong>be Specific</strong> · <strong>Simplify</strong> your language · <strong>Structure</strong> the output ("as a table," "as a numbered list") · <strong>Share feedback</strong> and iterate. <a href="https://www.aiforeducation.io/ai-resources/effective-prompting-for-educators" target="_blank" rel="noopener">Their guide</a> shows the weak→strong progression.</p>
+      </div>
+      <div>
+        <h4>RTFC (Matt Miller / Ditch That Textbook)</h4>
+        <p><strong>Role</strong> ("You are a 7th grade social studies teacher…") · <strong>Task</strong> · <strong>Format</strong> · <strong>Context</strong> (standard, time block, what students already know). <a href="https://classwork.com/teachers-guide-to-prompting-with-rtfc-clear/" target="_blank" rel="noopener">Guide with examples</a>. You'll notice every prompt on this shelf quietly follows it.</p>
+      </div>
+    </div>
+    <div class="callout">
+      <h4>The pro move: make Claude interview you</h4>
+      <p>Add <em>"Before you generate anything, ask me the 3–5 questions you need answered to do this well"</em> to any big request. Teachers call this <strong>flipped interaction</strong> — it front-loads the details you'd otherwise fix in five rounds of edits. Second pro move, <strong>meta-prompting</strong>: paste a mediocre prompt and ask "improve this prompt, then run the improved version." Watching Claude rewrite your prompts teaches you prompting faster than any course.</p>
+    </div>
+
+    <hr>
+
+    <!-- ============ PLANNING ============ -->
+    <h2 id="planning">Lesson planning</h2>
+
+    <h4>Skeleton first (never ask for a full plan cold)</h4>
+    <div class="panel you copyblock">
+      <span class="label">Prompt</span>
+      <p class="prompt-text">Give me 3 different lesson shapes for teaching [TOPIC] to my [GRADE] class in [MINUTES] minutes — one discussion-driven, one primary-source-analysis, one simulation or game-based. Two sentences each. Don't build anything out yet.</p>
+    </div>
+
+    <h4>Full build-out (after you pick a skeleton)</h4>
+    <div class="panel you copyblock">
+      <span class="label">Prompt</span>
+      <p class="prompt-text">Build out option [N] as a complete [MINUTES]-minute lesson aligned to [STANDARD]. Include: timed agenda, slide text (max 5 slides, max 25 words each), discussion questions at three depths (recall / analysis / judgment), materials list, a plan-B if the main activity stalls, and an exit ticket. Then critique your own plan: where will my students get lost, and which direction is ambiguous?</p>
+    </div>
+
+    <h4>Adapt a proven lesson instead of inventing one</h4>
+    <div class="panel you copyblock">
+      <span class="label">Prompt</span>
+      <p class="prompt-text">I'm pasting a lesson from [C3 Teachers / DIG / DocsTeach]. Adapt it for my class: [MINUTES] minutes, reading levels from [LOW] to [HIGH] grade, [CLASS SIZE] students, and my house style. Keep the inquiry structure and sources; change pacing, scaffolds, and formatting. List what you changed and why.
+
+[PASTE LESSON]</p>
+    </div>
+
+    <!-- ============ TICKETS ============ -->
+    <h2 id="tickets">Warm-ups, do-nows &amp; exit tickets</h2>
+
+    <h4>A week of do-nows in one shot</h4>
+    <div class="panel you copyblock">
+      <span class="label">Prompt</span>
+      <p class="prompt-text">Here are my lesson objectives for next week, Monday–Friday: [LIST]. Write a 3–5 minute do-now for each day: the student-facing prompt (projectable, big text), expected time, and one teacher note on what to listen for in responses. Each should connect to that day's objective, and Friday's should spiral back to Monday's.</p>
+    </div>
+
+    <h4>Exit tickets that tell you something</h4>
+    <div class="panel you copyblock">
+      <span class="label">Prompt</span>
+      <p class="prompt-text">Write an exit ticket for today's lesson on [TOPIC]: 1 recall question, 1 application question ("what would happen if…"), and 1 self-assessment ("what's still muddiest?"). Half-page format, plus a Google Forms version (questions and answer options listed so I can paste them in).</p>
+    </div>
+
+    <!-- ============ DIFFERENTIATION ============ -->
+    <h2 id="diff">Differentiation &amp; special education</h2>
+    <p class="small">Full pathway with the accommodation-to-prompt table: <a href="special-ed.html">Special Education</a>. Never include student names or IEP documents.</p>
+
+    <h4>Three tiers, same dignity</h4>
+    <div class="panel you copyblock">
+      <span class="label">Prompt</span>
+      <p class="prompt-text">Create three versions of the attached reading with identical core content and the same [N] boldfaced key terms. Tier 1: on-level ([GRADE]), lightly edited for clarity. Tier 2: ~2 grades below, chunked with subheadings, vocabulary box on top. Tier 3: ~3-4 grades below, chunked, one "stop and check" question per chunk, 3 sentence frames for the summary task. All three must answer the same essential question and look visually similar so no version reads as the "easy one."</p>
+    </div>
+
+    <h4>Accommodate a whole assignment</h4>
+    <div class="panel you copyblock">
+      <span class="label">Prompt</span>
+      <p class="prompt-text">Adapt the attached assignment for a student with accommodations for [reduced writing demand / chunked directions / visual supports — edit to match]. Keep the same learning target. Produce: directions as a numbered checklist (one action per step), a pre-labeled graphic organizer, a paragraph frame with sentence starters, and a short "what good looks like" example on a DIFFERENT topic so it can't be copied.</p>
+    </div>
+
+    <!-- ============ ELL ============ -->
+    <h2 id="ell">Multilingual learners (ELL)</h2>
+
+    <h4>Bilingual glossary from your own text</h4>
+    <div class="panel you copyblock">
+      <span class="label">Prompt</span>
+      <p class="prompt-text">From the attached reading, pull the 8–10 vocabulary words most likely to block comprehension for an intermediate English learner whose home language is [LANGUAGE]. Make a three-column glossary: English term | student-friendly English definition | [LANGUAGE] translation. Flag any false cognates with a ⚠ and one-line warning. Then list the true English–[LANGUAGE] cognates in the passage — they're free confidence.</p>
+    </div>
+
+    <h4>Scaffolds by proficiency level</h4>
+    <div class="panel you copyblock">
+      <span class="label">Prompt</span>
+      <p class="prompt-text">For the attached writing task, create supports at three English proficiency levels: (1) emerging — sentence frames with a word bank, (2) developing — sentence starters plus transition-word list, (3) bridging — a paragraph outline only. Same task and rubric for everyone; only the scaffolding changes.</p>
+    </div>
+    <p class="small">The gold-standard guidance here is Colorín Colorado's <a href="https://www.colorincolorado.org/article/supporting-ell-instruction-ai-ideas-educators" target="_blank" rel="noopener">Supporting ELL Instruction with AI</a> — including the caution that translation supports language instruction, never replaces it.</p>
+
+    <!-- ============ SOURCES ============ -->
+    <h2 id="sources-p">Primary sources <span class="chip">Social Studies</span></h2>
+    <p class="small">Full pathway with the archive list: <a href="sources.html">Primary Sources</a>. Rule one: paste verified text from an archive — never ask AI to quote documents from memory.</p>
+
+    <h4>Raw document → junior-high document study</h4>
+    <div class="panel you copyblock">
+      <span class="label">Prompt</span>
+      <p class="prompt-text">Below is [DOCUMENT] pasted from [loc.gov / Avalon / DocsTeach]. For my [GRADE] class: (1) a parallel-text version — original left, faithful modern English right, keeping 2–3 famous lines verbatim; (2) SHEG-style questions: 2 sourcing, 2 contextualization, 2 close-reading tied to specific lines; (3) a 6-term vocabulary box; (4) one C3 Dimension 3 task using two quotes as evidence for a claim. Return as a formatted Word document.
+
+[PASTE DOCUMENT]</p>
+    </div>
+
+    <!-- ============ REVIEW ============ -->
+    <h2 id="review-p">Review &amp; study</h2>
+    <p class="small">Import instructions for each platform: <a href="review.html">Review pathway</a>.</p>
+
+    <h4>One study guide → four platforms</h4>
+    <div class="panel you copyblock">
+      <span class="label">Prompt</span>
+      <p class="prompt-text">From my attached study guide on [UNIT], generate all four of these:
+1. Quizlet: 25 term/definition pairs, tab-separated, one per line, definitions under 20 words.
+2. Kahoot .xlsx: 20 MC questions (columns: Question | Answer 1-4 | Time limit | Correct answer number; questions ≤120 chars, answers ≤75). Wrong answers = plausible misconceptions.
+3. Blooket CSV: same questions (Question, Answers 1-4, Correct Answer as number, Time Limit 20).
+4. Gimkit CSV: same questions reshaped (Question, Correct Answer as text, then 3 incorrect answers).
+Match my study guide's phrasing throughout.</p>
+    </div>
+
+    <h4>Self-quiz artifact for home practice</h4>
+    <div class="panel you copyblock">
+      <span class="label">Prompt</span>
+      <p class="prompt-text">Build an interactive self-quiz artifact from my attached study guide: 20 questions one at a time, instant feedback with a one-sentence explanation for wrong answers, final score with "review these topics" suggestions. Big buttons, phone-friendly. I'll publish the link and post it in Google Classroom.</p>
+    </div>
+
+    <!-- ============ PARENTS ============ -->
+    <h2 id="parents">Parent &amp; family communication</h2>
+
+    <h4>The 4 PM tone pass</h4>
+    <div class="panel you copyblock">
+      <span class="label">Prompt</span>
+      <p class="prompt-text">Below is my blunt draft of an email to a parent about [SITUATION]. Rewrite it: professional but warm, no accusatory language, open with something genuinely positive about the student, state the concern with one concrete example, end with a partnership ask and one specific next step. Keep it under 150 words — parents skim. Show me the rewrite only.
+
+[PASTE YOUR HONEST DRAFT]</p>
+    </div>
+    <p class="small">This is the single most-recommended communication technique in the teacher-AI literature: you supply the facts and the fairness; Claude supplies the 4 PM diplomacy. Read every word before sending, and keep student details minimal.</p>
+
+    <h4>Friday newsletter, in your voice</h4>
+    <div class="panel you copyblock">
+      <span class="label">Prompt</span>
+      <p class="prompt-text">Using my newsletter style (samples in this Project), draft this week's family update from these notes: [3-5 BULLETS OF WHAT HAPPENED / WHAT'S COMING]. Sections: what we learned, what's coming next week, one way to help at home (specific, 10 minutes, no printer). Then produce a Spanish version on the same page, English first. Flag any phrase that might not translate cleanly.</p>
+    </div>
+
+    <!-- ============ FEEDBACK ============ -->
+    <h2 id="feedback">Feedback &amp; rubrics</h2>
+
+    <div class="callout gold">
+      <h4>The line the research draws</h4>
+      <p>Rubric <em>creation</em> and first-pass feedback drafting: well-supported, big time savings. Letting AI <em>assign grades</em>: don't — studies show weak AI–human score agreement and documented bias, and Anthropic's own educator research found teachers rate AI grading its least effective use. The rule teachers converge on: <strong>Claude drafts feedback, you own every grade, and students never receive raw AI output</strong>. (See <a href="https://www.edweek.org/technology/is-it-ethical-to-use-ai-to-grade/2025/02" target="_blank" rel="noopener">EdWeek's ethics piece</a>.)</p>
+    </div>
+
+    <h4>Single-point rubric (the formative favorite)</h4>
+    <div class="panel you copyblock">
+      <span class="label">Prompt</span>
+      <p class="prompt-text">Create a single-point rubric for [ASSIGNMENT] for [GRADE]: 4–5 criteria rows, each with only the "proficient" descriptor in student-friendly language, plus blank columns for "glows" and "grows" comments. Then a second version rewritten as an I-can checklist students self-assess with before turning it in.</p>
+    </div>
+
+    <h4>Glow-and-grow first pass (you finish it)</h4>
+    <div class="panel you copyblock">
+      <span class="label">Prompt</span>
+      <p class="prompt-text">Here is my rubric and one student paragraph (no name attached). Draft feedback: one specific glow tied to a rubric criterion, one specific grow with a concrete revision move the student can do in 5 minutes, written in an encouraging voice for a [GRADE] student. Quote the student's actual words when praising. I will edit before returning it.
+
+[PASTE RUBRIC + WORK]</p>
+    </div>
+
+    <!-- ============ DATA ============ -->
+    <h2 id="data">Class data (de-identified)</h2>
+
+    <h4>Exit-ticket item analysis → tomorrow's groups</h4>
+    <div class="panel you copyblock">
+      <span class="label">Prompt</span>
+      <p class="prompt-text">Below are today's exit-ticket results as CSV with student initials only (no names). Give me: (1) per-question analysis — what % missed each and what the wrong answers suggest about the misconception; (2) the top 2 misconceptions with a likely cause; (3) a 10-minute reteach mini-lesson for the biggest one; (4) three flexible groups for tomorrow with a targeted task each. Present the groups by initials.
+
+[PASTE CSV]</p>
+    </div>
+    <p class="small"><strong>Privacy rule:</strong> initials or IDs only, never names or anything identifying — removing names alone isn't full de-identification, so keep context generic too. Claude for Teachers runs under FERPA-aligned K-12 terms, but district policy governs what you may upload; when unsure, ask your admin. With Cowork, this analysis can become a <a href="tools.html#cowork">scheduled daily task</a> — Anthropic's own launch demo is "review exit tickets daily at 4 PM."</p>
+
+    <!-- ============ META ============ -->
+    <h2 id="meta">Meta-moves (the prompts about prompts)</h2>
+
+    <h4>Turn a good session into a permanent skill</h4>
+    <div class="panel you copyblock">
+      <span class="label">Prompt</span>
+      <p class="prompt-text">That output was exactly right. Turn what we just did into a reusable custom skill: write the SKILL.md with a name and a "pushy" description saying exactly when to auto-activate, fold in every formatting decision we settled on, and give me the zip-and-upload steps.</p>
+    </div>
+    <p class="small">Why and how this works: the <a href="skills.html">Durable Skills pathway</a>.</p>
+
+    <h4>End-of-unit retrospective</h4>
+    <div class="panel you copyblock">
+      <span class="label">Prompt</span>
+      <p class="prompt-text">We've built materials for my [UNIT] unit across several chats in this Project. Review what we made and tell me: what's missing for a complete unit (assessment? sub plan? family letter?), which materials are inconsistent with each other, and what to build first next time so the rest goes faster.</p>
+    </div>
+
+    <hr>
+    <p class="narrow small">Want more? The two best external prompt collections are the <a href="https://www.aiforeducation.io/prompts" target="_blank" rel="noopener">AI for Education Prompt Library</a> (100+ prompts, tagged by grade band) and Jeremy Caplan's <a href="https://www.the74million.org/article/11-ai-prompts-every-teacher-should-know/" target="_blank" rel="noopener">11 AI Prompts Every Teacher Should Know</a>. Matt Miller's book <a href="https://ditchthattextbook.com/ai-edu/" target="_blank" rel="noopener"><em>AI for Educators</em></a> is the most-recommended starting book in teacher PD.</p>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Built with ❤️ (and Claude Code) for a great teacher. · <a href="index.html">Home</a> · <a href="tools.html">Toolbox</a> · <a href="library.html">Resource Library</a></p>
+    <p class="small">Not affiliated with or endorsed by Anthropic. Always review AI-generated materials before classroom use, and follow your district's AI and student-privacy policies.</p>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+</body>
+</html>

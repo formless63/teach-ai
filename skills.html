@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Durable, Repeatable Skills — Teach + AI</title>
+<meta name="description" content="How a teacher turns a workflow that works into a permanent Claude skill: the prompt → Project → Skill ladder, SKILL.md anatomy, and real teacher skill examples.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍎</text></svg>">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Teach<span class="spark"> + </span>AI</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="site-nav" id="nav">
+      <a href="start.html">Start Here</a>
+      <a href="index.html#pathways">Pathways</a>
+      <a href="prompts.html">Prompts</a>
+      <a href="tools.html">Toolbox</a>
+      <a href="library.html">Resource Library</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    <span class="kicker">Pathway · Durable Skills</span>
+    <h1>Stop re-typing your best prompts. Make them permanent.</h1>
+    <p class="lede">The difference between dabbling with AI and actually saving hours every week is <strong>durability</strong> — capturing a workflow that works once so it works forever, automatically. Claude has a ladder for this, and the top rung is a custom Skill.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+
+    <h2>The durability ladder</h2>
+    <p class="narrow">Every workflow on this site can live at three levels of permanence. Move things up the ladder as they prove themselves:</p>
+
+    <ol class="steps narrow">
+      <li>
+        <strong>Level 1 — A saved prompt</strong>
+        You keep the prompt text (our <a href="prompts.html">Prompt Shelf</a> is built for this) and paste it when needed. Zero setup, but you're still driving.
+      </li>
+      <li>
+        <strong>Level 2 — Project instructions</strong>
+        Rules that should apply to <em>everything</em> in a class — your grade level, house style, accommodation tiers — go in the <a href="tools.html#projects">Project's custom instructions</a>. Now "make me a Tier 3 version" needs no explanation. This is where most teachers should live for the first month.
+      </li>
+      <li>
+        <strong>Level 3 — A custom Skill</strong>
+        A skill is a packaged recipe — instructions plus optional template files — that Claude <em>automatically activates</em> whenever the task matches, in chat, Cowork, and Claude Code. Your worksheet format, your lesson-plan template, your newsletter voice: defined once, applied every time, shareable with colleagues as a single file.
+      </li>
+    </ol>
+
+    <div class="callout gold">
+      <h4>The rule of three</h4>
+      <p>The third time you catch yourself re-explaining the same format or process to Claude, that's the signal: promote it up the ladder. Teachers who publish their workflows — like Phillip Alcock's <a href="https://phillipalcock.substack.com/p/claude-for-teachers" target="_blank" rel="noopener">Context → Project → Skill pipeline</a> — all converge on this pattern.</p>
+    </div>
+
+    <hr>
+
+    <h2>What a skill looks like inside</h2>
+    <p class="narrow">A skill is just a folder with a <code>SKILL.md</code> file (plus any templates you want bundled), zipped and uploaded once at <strong>Customize → Skills</strong> in claude.ai. The frontmatter's <code>description</code> is how Claude decides when to activate it — make it specific and a little pushy. Here's a realistic teacher skill, ready to adapt:</p>
+
+    <div class="demo">
+      <div class="demo-title">🧩 Example: a "house worksheet" skill <span class="chip tool">SKILL.md</span></div>
+      <div class="demo-body">
+        <div class="panel you copyblock">
+          <span class="label">SKILL.md — copy, edit, zip the folder, upload</span>
+          <p class="prompt-text">---
+name: Smith-worksheet-style
+description: Use whenever creating or reformatting any student-facing handout, worksheet, guided notes, or reading for Ms. Smith's 7th grade social studies classes. Applies her required house format and reading-level defaults. Always use for worksheet requests, even quick ones.
+---
+
+# Ms. Smith's worksheet house style
+
+When creating any student-facing document:
+
+1. Header block: assignment title, then one line: Name ________ Date ________ Period ____
+2. If there is a reading: vocabulary table FIRST (term | kid-friendly definition), max 8 terms.
+3. Directions: numbered, one action per number, inside a shaded box.
+4. Body text at a 7th grade reading level unless a tier is specified:
+   - Tier 2 = ~5th grade level, chunked with subheadings
+   - Tier 3 = ~4th grade level, chunked, one "stop and check" question per chunk, 3 sentence frames for any writing task
+5. Questions numbered, answer space sized to expected response length.
+6. Footer: unit name + page number. Never more than two fonts. No clip art.
+7. Output as a .docx unless asked otherwise, using assets/worksheet-template.docx as the base if present.</p>
+        </div>
+        <div class="panel claude">
+          <span class="label">What changes</span>
+          <p>From now on, any request that smells like a worksheet — in any chat, or across a whole folder in Cowork — comes out in her format at the right tier, without her saying a word about formatting. Drop her actual Word template into an <code>assets/</code> folder inside the skill and Claude builds on the real file.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2>Three ways to build one (easiest first)</h2>
+    <div class="card-grid">
+      <div class="card">
+        <span class="icon">💬</span>
+        <h3>1 · Ask Claude to write it</h3>
+        <p>End a chat that went well with: <em>"Turn what we just did into a custom skill: write the SKILL.md with a name and a description that says exactly when to use it, and tell me how to zip and upload it."</em> Anthropic also publishes a <a href="https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md" target="_blank" rel="noopener">skill-creator skill</a> that interviews you and drafts, tests, and packages the skill for you.</p>
+      </div>
+      <div class="card">
+        <span class="icon">🖥️</span>
+        <h3>2 · Record your screen</h3>
+        <p>In Cowork on Mac, choose <strong>Create skill → Record your screen</strong>, do the task once by hand (up to ~10 minutes), and Claude builds the skill from what it watched. The recording is discarded after processing.</p>
+      </div>
+      <div class="card">
+        <span class="icon">📦</span>
+        <h3>3 · Write it yourself</h3>
+        <p>Folder → <code>SKILL.md</code> (like the example above) → optional <code>assets/</code> templates → zip → upload at Customize → Skills. Full walkthrough in Anthropic's <a href="https://support.claude.com/en/articles/12512198-how-to-create-custom-skills" target="_blank" rel="noopener">official guide</a>; Codecademy has a teacher-framed <a href="https://www.codecademy.com/article/how-to-build-claude-skills" target="_blank" rel="noopener">lesson-plan-generator tutorial</a>.</p>
+      </div>
+    </div>
+
+    <div class="callout teal">
+      <h4>Rules of good skill-writing (from Anthropic's own authoring docs)</h4>
+      <ul>
+        <li><strong>The description does the heavy lifting</strong> — say what it does <em>and when to use it</em>; skills under-trigger, so be assertive ("Always use for…").</li>
+        <li><strong>Keep the body under ~500 lines</strong>; put long reference material in separate bundled files Claude loads only when needed.</li>
+        <li><strong>Bundle real templates</strong> — an actual .docx in <code>assets/</code> beats a written description of your format.</li>
+        <li><strong>Explain the why</strong>, not just rules — Claude follows reasoning better than bare commandments.</li>
+      </ul>
+      <p class="small">Sources: <a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices" target="_blank" rel="noopener">skill authoring best practices</a> · <a href="https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills" target="_blank" rel="noopener">Anthropic engineering blog</a> · free course: <a href="https://anthropic.skilljar.com/introduction-to-agent-skills" target="_blank" rel="noopener">Introduction to agent skills</a></p>
+    </div>
+
+    <hr>
+
+    <h2>Steal from the pros</h2>
+    <div class="resource">
+      <h4><a href="https://github.com/anthropics/k12-teacher-skills" target="_blank" rel="noopener">anthropics/k12-teacher-skills — the official teacher skills, open source</a></h4>
+      <p>The lesson-planning and differentiation skills that ship with Claude for Teachers (already active on her account), co-developed with Learning Commons and tested with real teachers. The differentiation skill's approach — tiered below/at/above-proficiency versions that keep core content constant — is the reference implementation for any skill you write. Includes evaluation rubrics showing how Anthropic tests whether a skill actually works.</p>
+      <span class="meta">GitHub · Apache-2.0</span>
+    </div>
+    <div class="resource">
+      <h4><a href="https://howtoteachwithai.substack.com/p/43-claude-skills-that-give-you-the" target="_blank" rel="noopener">43 Claude Skills for teachers — Doan Winkel</a></h4>
+      <p>A huge idea bank of teacher-built skills: Rubric Builder, Accommodation Adapter (IEP-style accommodations that preserve rigor), Multilingual Support Builder, parent Email &amp; Announcement Writer in your voice, Content Repurposer (one lecture → handout + quiz + study guide). Also recommends the "About Me folder" of course context that feeds all your skills.</p>
+      <span class="meta">How to Teach with AI · June 2026</span>
+    </div>
+    <div class="resource">
+      <h4><a href="https://github.com/anthropics/skills" target="_blank" rel="noopener">anthropics/skills — the general skill library</a></h4>
+      <p>Anthropic's open skill collection, including the document skills and the skill-creator. Browse the <code>template/</code> folder for a clean starting skeleton.</p>
+      <span class="meta">GitHub</span>
+    </div>
+
+    <h3>Five skills worth building first</h3>
+    <div class="table-scroll">
+    <table>
+      <tr><th>Skill</th><th>What it encodes</th><th>Payoff</th></tr>
+      <tr><td>Worksheet house style</td><td>Your format spec + Word template (example above)</td><td>Every handout consistent, forever</td></tr>
+      <tr><td>Accommodation tiers</td><td>What Tier 2 / Tier 3 means for your students</td><td>"All three tiers, please" is the whole prompt</td></tr>
+      <tr><td>Lesson-plan template</td><td>Your school's required plan format + your teaching style</td><td>Admin-ready plans from a topic sentence</td></tr>
+      <tr><td>Parent newsletter voice</td><td>2–3 past newsletters as style samples + structure</td><td>Friday update drafts itself (see <a href="classroom.html">Classroom page</a>)</td></tr>
+      <tr><td>Review-set generator</td><td>Your question-quality rules + the four platform formats</td><td>Study guide → Quizlet/Blooket/Kahoot/Gimkit in one ask</td></tr>
+    </table>
+    </div>
+
+    <div class="btn-row">
+      <a class="btn" href="classroom.html">Next: the Google Classroom playbook →</a>
+      <a class="btn ghost" href="prompts.html">Browse the Prompt Shelf</a>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Built with ❤️ (and Claude Code) for a great teacher. · <a href="index.html">Home</a> · <a href="tools.html">Toolbox</a> · <a href="library.html">Resource Library</a></p>
+    <p class="small">Not affiliated with or endorsed by Anthropic. Always review AI-generated materials before classroom use, and follow your district's AI and student-privacy policies.</p>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+</body>
+</html>

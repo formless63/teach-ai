@@ -17,6 +17,9 @@ Pure static HTML/CSS/JS — no build step, no dependencies. Edit any `.html` fil
 | `review.html` | Study guides + Blooket/Kahoot/Quizlet/Gimkit import workflows |
 | `lessons.html` | Lesson planning workflows from published teacher practice |
 | `sources.html` | Primary source archives + Claude scaffolding (social studies) |
+| `skills.html` | Building durable, repeatable custom Skills (SKILL.md walkthrough) |
+| `classroom.html` | Google Classroom playbook + knowledge-management recommendation |
+| `prompts.html` | The Prompt Shelf — copy-paste prompt library incl. parent comms, ELL, feedback, data |
 | `tools.html` | Every Claude tool explained: chat, Projects, Artifacts, Skills, Cowork, Claude Code |
 | `library.html` | Every external resource, categorized, with verification dates |
 

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Google Classroom Playbook — Teach + AI</title>
+<meta name="description" content="How Claude fits into a Google Classroom school: the Drive bridge, artifact links as materials, partner tools that export to Classroom, and where to keep your knowledge base.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍎</text></svg>">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Teach<span class="spark"> + </span>AI</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="site-nav" id="nav">
+      <a href="start.html">Start Here</a>
+      <a href="index.html#pathways">Pathways</a>
+      <a href="prompts.html">Prompts</a>
+      <a href="tools.html">Toolbox</a>
+      <a href="library.html">Resource Library</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    <span class="kicker">Pathway · Google Classroom</span>
+    <h1>Claude in a Google Classroom school</h1>
+    <p class="lede">Your school runs on Google Classroom. Claude doesn't plug into Classroom directly — and it doesn't need to. The workflow that works is simple: <strong>Claude creates, Drive stores, Classroom delivers.</strong> Here's the whole playbook, honestly, including where Google's own AI fits.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+
+    <div class="callout gold">
+      <h4>The honest picture first</h4>
+      <p>There is no first-party Claude ↔ Google Classroom connector — Anthropic's Google connectors are <strong>Drive, Gmail, and Calendar</strong>. (Community-built Classroom connectors exist but require technical setup.) In practice this barely matters: Classroom is a delivery system, and everything Claude makes reaches it through Drive or a link, which takes seconds. Shake Up Learning's <a href="https://shakeuplearning.com/blog/claude-for-teachers-google-classroom-canva-whats-new-for-back-to-school/" target="_blank" rel="noopener">back-to-school guide</a> reaches the same conclusion: they're complementary, not competing.</p>
+    </div>
+
+    <h2>Bridge 1 · The Drive pipeline (your daily driver)</h2>
+    <p class="narrow">Connect the <a href="https://support.claude.com/en/articles/10166901-use-google-workspace-connectors" target="_blank" rel="noopener">Google Drive connector</a> once (Settings → Connectors → sign in with your school Google account, if your district allows it — otherwise a personal account plus manual upload works too). Then:</p>
+
+    <div class="demo">
+      <div class="demo-title">🔄 Demo: tomorrow's handout, chat to Classroom in one pass <span class="chip tool">Drive connector</span></div>
+      <div class="demo-body">
+        <div class="panel you copyblock">
+          <span class="label">You</span>
+          <p class="prompt-text">Create the guided-notes handout for tomorrow's lesson on the three branches of government (my house style, 7th grade, with the Tier 2 version too). Save both as Word files to my Drive folder "Civics Unit 3".</p>
+        </div>
+        <div class="panel claude">
+          <span class="label">Then, in Classroom (30 seconds)</span>
+          <p>New assignment → Add → Google Drive → pick the file. Use Classroom's <strong>"Make a copy for each student"</strong> option for work students fill in, and <strong>schedule the post</strong> for 7:55 AM so it appears as class starts. Claude can read files back from Drive too — "pull last year's unit plan from Drive and update it" works.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout teal">
+      <h4>The underrated superpower: Docs that sync into Projects</h4>
+      <p>Google Docs added to a Claude Project's knowledge <strong>stay synced with Drive</strong> — Claude always sees the latest version. Keep your pacing guide and unit outline as Google Docs, add them to your Classroom Project once, and never re-upload them again. (Note: this path wants native Google Docs, not .docx files — convert first.)</p>
+    </div>
+
+    <h2>Bridge 2 · Artifact links as Classroom materials</h2>
+    <p class="narrow">Interactive review games and self-quizzes built as <a href="tools.html#artifacts">Claude Artifacts</a> publish to a public link — post that link as a Classroom material or assignment and students use it with no accounts, no installs. One caveat worth respecting: <strong>published artifacts are public links</strong> (no password, potentially indexable), so they're perfect for practice games and study aids, and wrong for anything containing student information.</p>
+
+    <h2>Bridge 3 · The partner tools that export straight into Classroom</h2>
+    <p class="narrow">Three of the nine edtech tools integrated with Claude for Teachers are themselves deeply wired into Google Classroom — useful when you want the last mile automated:</p>
+    <div class="card-grid">
+      <a class="card" href="https://web.diffit.me/" target="_blank" rel="noopener">
+        <span class="icon">📄</span>
+        <h3>Diffit</h3>
+        <p>The leveled-readings tool. Its "send to" menu exports finished resources directly to Google Docs, Slides, Forms, <strong>and Google Classroom</strong>, still editable.</p>
+        <span class="go">diffit.me →</span>
+      </a>
+      <a class="card" href="https://www.briskteaching.com/how-brisk-integrates" target="_blank" rel="noopener">
+        <span class="icon">🧩</span>
+        <h3>Brisk Teaching</h3>
+        <p>A Chrome extension that works <em>inside</em> Google Docs, Slides, Forms, and Classroom — everything it creates lands in Drive automatically. Claims 1M+ teachers.</p>
+        <span class="go">briskteaching.com →</span>
+      </a>
+      <a class="card" href="https://www.magicschool.ai/" target="_blank" rel="noopener">
+        <span class="icon">🪄</span>
+        <h3>MagicSchool</h3>
+        <p>80+ teacher generators (built partly on Claude) with one-click export of assignments and quizzes to Docs, Forms, and Classroom.</p>
+        <span class="go">magicschool.ai →</span>
+      </a>
+    </div>
+    <p class="small">All nine Claude for Teachers partners (including these three) connect to Claude via MCP — details in the <a href="https://www.anthropic.com/news/claude-for-teachers" target="_blank" rel="noopener">official announcement</a>.</p>
+
+    <h2>Classroom-native moves worth knowing</h2>
+    <ul class="narrow">
+      <li><strong>Reuse post</strong> — anything you perfect this year is one click to repost next year. Pair with Claude's "update this for the new dates/standards" and your best units compound.</li>
+      <li><strong>Schedule posts</strong> — batch a week of Claude-generated warm-ups on Sunday, schedule them across the week, done.</li>
+      <li><strong>The rubric trick</strong> — Classroom's "Import from Sheets" only accepts rubrics in the exact format Classroom itself exports. So: export any existing Classroom rubric to Sheets once, then have Claude <em>edit that sheet in place</em> ("rewrite this rubric for the Athens/Sparta essay, same format, don't touch the layout") and import it back. Alice Keeler documents the flow: <a href="https://alicekeeler.com/2020/07/31/add-a-rubric-to-google-classroom-with-google-sheets/" target="_blank" rel="noopener">rubrics via Sheets</a>.</li>
+    </ul>
+
+    <h2>What about Gemini? Use both.</h2>
+    <p class="narrow">Your school's Education edition includes <a href="https://blog.google/products-and-platforms/products/education/classroom-ai-features/" target="_blank" rel="noopener">Gemini in Classroom</a> free — in-product lesson plans, quizzes, rubrics, and vocabulary lists, plus Read Along for oral-reading practice. The sensible split: <strong>Gemini for quick in-Classroom conveniences</strong> (a rubric attached to this assignment, right now), <strong>Claude for the deep work</strong> — the Projects that know your classroom, tiered readings, document studies, whole-folder restyling with Cowork, custom skills, and real .docx/.pptx output. They coexist happily; teachers routinely run both.</p>
+
+    <hr>
+
+    <h2 id="km">Where should everything live? (knowledge management)</h2>
+    <div class="split">
+      <div>
+        <p>The question every organized teacher asks eventually. For a Google school the answer is clear and pleasantly boring:</p>
+        <p><strong>Google Drive is the storage layer. Claude Projects are the working layer.</strong></p>
+        <ul>
+          <li><strong>One Project per prep</strong> ("7th World History", "8th Civics") — not one giant Teaching project. Each holds its own instructions and knowledge.</li>
+          <li><strong>Living documents stay in Drive as Google Docs</strong> (pacing guide, unit outlines) and sync into Project knowledge automatically.</li>
+          <li><strong>Stable artifacts</strong> (rubric template, exemplar worksheet, style spec) upload directly into Project knowledge.</li>
+          <li><strong>Claude's built-in memory</strong> (all plans, 2026) remembers <em>you</em> — preferences and context across chats — but it's not a document store; it complements Projects rather than replacing them.</li>
+          <li>Messy Drive? Claude can help reorganize the folder tree itself — Anthropic publishes a <a href="https://claude.com/resources/use-cases/organize-files-in-google-drive" target="_blank" rel="noopener">walkthrough</a>.</li>
+        </ul>
+      </div>
+      <div>
+        <div class="callout">
+          <h4>If she's a Notion person instead</h4>
+          <p>Notion is the one knowledge platform with a truly polished official Claude connector (<a href="https://www.notion.com/help/notion-mcp" target="_blank" rel="noopener">Notion MCP</a>) — one OAuth click in Claude's connector directory and Claude can search, read, and create pages in her workspace. It's the best alternative if she already lives in Notion; otherwise Drive + Projects wins on zero-new-tools grounds. (Obsidian and OneNote are possible but need technical setup — not recommended here.)</p>
+        </div>
+        <div class="callout teal">
+          <h4>A school-account caution</h4>
+          <p>Whether the Drive connector may be linked to a <em>school</em> Google account is a district policy question — some districts restrict third-party OAuth. If it's blocked, the manual route (download from Claude → upload to Drive) costs about 15 seconds per file, and published artifact links need no integration at all.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <a class="btn" href="prompts.html">Grab prompts from the Shelf →</a>
+      <a class="btn ghost" href="skills.html">Make workflows durable with Skills</a>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Built with ❤️ (and Claude Code) for a great teacher. · <a href="index.html">Home</a> · <a href="tools.html">Toolbox</a> · <a href="library.html">Resource Library</a></p>
+    <p class="small">Not affiliated with or endorsed by Anthropic. Always review AI-generated materials before classroom use, and follow your district's AI and student-privacy policies.</p>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+</body>
+</html>
