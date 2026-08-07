@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consistent Look &amp; Feel — Teach + AI</title>
+<meta name="description" content="Using Claude and Cowork to transform a decade of mismatched worksheets and materials into one consistent, professional format.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍎</text></svg>">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Teach<span class="spark"> + </span>AI</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="site-nav" id="nav">
+      <a href="start.html">Start Here</a>
+      <a href="index.html#pathways">Pathways</a>
+      <a href="tools.html">Toolbox</a>
+      <a href="library.html">Resource Library</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    <span class="kicker">Pathway · Consistent Look &amp; Feel</span>
+    <h1>Turn a decade of mismatched materials into one clean format</h1>
+    <p class="lede">Every teacher's unit folder is an archaeology dig: a worksheet from a 2014 workshop, a colleague's handout in Comic Sans, three fonts on one page. Students navigate materials better when the format is predictable — and this is the single most automatable job in teaching.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+
+    <h2>First: define your "house style" once</h2>
+    <p class="narrow">Before restyling anything, spend ten minutes writing down what your materials should look like. This becomes a reusable spec you'll paste into prompts — or better, save in your <a href="tools.html#projects">Classroom Project</a> or as a <a href="tools.html#skills">custom skill</a> so it applies automatically forever.</p>
+
+    <div class="demo">
+      <div class="demo-title">🎨 A starter style spec (edit to taste)</div>
+      <div class="demo-body">
+        <div class="panel you copyblock">
+          <span class="label">Save this in your Project instructions</span>
+          <p class="prompt-text">My worksheet house style — apply to everything student-facing:
+• Header block: assignment title, then "Name ________  Date ________  Period ____" on one line
+• Body font: one clean serif, 12pt; headings bold, one size only
+• Directions: numbered, one action per number, inside a light shaded box
+• Vocabulary: always in a two-column table (term | kid-friendly definition) before the reading
+• Questions: numbered, with answer space sized to the expected response
+• Footer: unit name + page number
+• Reading level: 7th grade default
+• Never use clip art, word art, or more than two fonts</p>
+        </div>
+      </div>
+    </div>
+
+    <h2>Level 1 · One document at a time (chat)</h2>
+    <div class="demo">
+      <div class="demo-title">📄 Demo: rescue one inherited worksheet <span class="chip tool">Chat + file creation</span></div>
+      <div class="demo-body">
+        <div class="panel you copyblock">
+          <span class="label">You (attach the old worksheet — a photo of a paper copy works too)</span>
+          <p class="prompt-text">Reformat this worksheet to my house style (in this Project's instructions). Keep every question, number, and image reference exactly as-is — change only formatting, layout, and the directions wording if unclear. Flag anything you had to interpret. Return it as a Word document.</p>
+        </div>
+        <div class="panel claude">
+          <span class="label">Claude returns</span>
+          <p>A clean .docx in your format, plus a note like "the original's question 7 referenced a map that wasn't included — left a placeholder." Claude reads photos of paper worksheets, so even your filing-cabinet-only classics can be digitized and restyled in one step.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2>Level 2 · The whole folder at once (Cowork)</h2>
+    <p class="narrow">This is the flagship use of <a href="tools.html#cowork">Claude Cowork</a> — and the exact workflow Anthropic demonstrates for teachers. Point it at a folder on your computer and describe the outcome:</p>
+    <div class="demo">
+      <div class="demo-title">🗂️ Demo: restyle 30 files while you make dinner <span class="chip tool">Cowork</span></div>
+      <div class="demo-body">
+        <div class="panel you copyblock">
+          <span class="label">You (in Cowork, with your unit folder selected)</span>
+          <p class="prompt-text">This folder holds all my "Ancient Rome" unit materials — about 30 files collected over eight years in different formats. For each one: (1) reformat to my house style in the attached example doc, (2) keep all content identical, (3) save as both .docx and .pdf into a new subfolder "Rome — Restyled", using consistent file names like "Rome_03_Worksheet_Gladiators". Give me a final report: files converted, files skipped and why, and anything that looked like a duplicate.</p>
+        </div>
+        <div class="panel claude">
+          <span class="label">Cowork returns</span>
+          <p>A clean, consistently named, consistently formatted unit folder — plus a report you can skim in two minutes. You approve actions as it works (or let trusted routines run automatically). Do one unit per week and the whole filing cabinet is done by fall break.</p>
+        </div>
+        <div class="panel note">
+          <span class="label">Real-world check</span>
+          <p>Always spot-check a few converted files against the originals before using them — agentic tools are excellent but not infallible, and a two-minute skim catches the rare mangled table.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2>Level 3 · Slides, too</h2>
+    <p class="narrow">The same trick works on presentations. With <a href="tools.html#skills">file creation</a>, Claude outputs real .pptx files: <em>"Rebuild these three old slide decks in my deck template: title slide with unit + lesson name, agenda slide, max 25 words per content slide, one 'turn and talk' slide per section, exit ticket last."</em> One middle school history teacher documented generating a 15-slide unit-overview deck with speaker notes plus a matching parent handout from just an outline — see <a href="https://robvossai.substack.com/p/claude-in-the-classroom" target="_blank" rel="noopener">Claude in the Classroom</a> (Smart Teaching Evolved).</p>
+
+    <div class="callout teal">
+      <h4>Why this pathway pays off twice</h4>
+      <p>Consistency isn't just aesthetics — predictable formats are themselves an accessibility support. When directions always look the same and vocabulary always comes first, students with attention and processing differences spend their effort on the content, not on decoding your layout. This pathway and the <a href="special-ed.html">special education pathway</a> are close cousins.</p>
+    </div>
+
+    <div class="btn-row">
+      <a class="btn" href="lessons.html">Next pathway: lesson planning →</a>
+      <a class="btn ghost" href="index.html#pathways">All pathways</a>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Built with ❤️ (and Claude Code) for a great teacher. · <a href="index.html">Home</a> · <a href="tools.html">Toolbox</a> · <a href="library.html">Resource Library</a></p>
+    <p class="small">Not affiliated with or endorsed by Anthropic. Always review AI-generated materials before classroom use, and follow your district's AI and student-privacy policies.</p>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+</body>
+</html>

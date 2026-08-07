@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review Materials &amp; Study Tools — Teach + AI</title>
+<meta name="description" content="Using Claude to create study guides, review games, and quiz sets — including ready-to-import files for Kahoot, Blooket, Quizlet, and Gimkit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍎</text></svg>">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Teach<span class="spark"> + </span>AI</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="site-nav" id="nav">
+      <a href="start.html">Start Here</a>
+      <a href="index.html#pathways">Pathways</a>
+      <a href="tools.html">Toolbox</a>
+      <a href="library.html">Resource Library</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    <span class="kicker">Pathway · Review &amp; Study</span>
+    <h1>Review materials in the formats your students already love</h1>
+    <p class="lede">Junior high runs on Blooket, Kahoot, Quizlet, and Gimkit. The secret most teachers don't know: every one of those platforms imports question sets from a file — and Claude writes those files perfectly if you tell it the exact format.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+
+    <h2>The golden rule of review materials</h2>
+    <p class="narrow"><strong>Always generate from your actual unit content</strong> — paste your study guide, notes outline, or textbook section into the chat (or keep them in your <a href="tools.html#projects">Classroom Project</a>). Generic "questions about ancient Rome" get generic results; questions generated from <em>your</em> materials match what you actually taught and how you phrased it.</p>
+
+    <h2>Game imports: the exact formats</h2>
+    <p class="narrow">Each platform's official import format, with a prompt that produces it. Claude can also hand you a finished .xlsx or .csv file directly (via <a href="tools.html#skills">file creation</a>) — say "give me the file" rather than just the text.</p>
+
+    <div class="demo">
+      <div class="demo-title">🎮 Quizlet (easiest — plain paste) <span class="chip tool">Chat</span></div>
+      <div class="demo-body">
+        <div class="panel you copyblock">
+          <span class="label">You</span>
+          <p class="prompt-text">From my attached unit study guide on feudal Japan, create 25 term/definition pairs for Quizlet. Format: tab-separated, one pair per line, no numbering, no header. Definitions under 20 words, at a 7th grade reading level, matching the phrasing in my study guide.</p>
+        </div>
+        <div class="panel claude">
+          <span class="label">Then</span>
+          <p>Paste the output into Quizlet's <a href="https://help.quizlet.com/hc/en-us/articles/360029977151-Creating-sets-by-importing-content" target="_blank" rel="noopener">Import box</a> (tab is the safest separator since definitions often contain commas). Bonus: a Quizlet set can then be <a href="https://help.blooket.com/hc/en-us/articles/16015183359511-How-to-Import-Questions-from-Quizlet-into-Blooket" target="_blank" rel="noopener">imported straight into Blooket</a>.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="demo">
+      <div class="demo-title">🎮 Kahoot (spreadsheet template) <span class="chip tool">File creation</span></div>
+      <div class="demo-body">
+        <div class="panel you copyblock">
+          <span class="label">You</span>
+          <p class="prompt-text">Create a Kahoot import spreadsheet (.xlsx) from my attached Constitution study guide: 20 multiple-choice questions. Columns exactly: Question | Answer 1 | Answer 2 | Answer 3 | Answer 4 | Time limit in seconds | Correct answer number(s). Hard limits: questions ≤120 characters, answers ≤75 characters. Mix difficulty: 8 recall, 8 application ("which branch would…"), 4 scenario questions. Make wrong answers plausible misconceptions, not jokes.</p>
+        </div>
+        <div class="panel claude">
+          <span class="label">Then</span>
+          <p>Download the .xlsx and use Kahoot's <a href="https://support.kahoot.com/hc/en-us/articles/115002812547-How-to-import-questions-from-a-spreadsheet-to-your-kahoot" target="_blank" rel="noopener">Import spreadsheet</a> flow. The "plausible misconceptions" line is what separates a good review game from a trivia toy.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="demo">
+      <div class="demo-title">🎮 Blooket &amp; Gimkit (CSV) <span class="chip tool">File creation</span></div>
+      <div class="demo-body">
+        <div class="panel you copyblock">
+          <span class="label">You — Blooket version</span>
+          <p class="prompt-text">Make a Blooket import CSV from my attached WWI study guide: 20 questions. Columns: Question, Answer 1, Answer 2, Answer 3, Answer 4, Correct Answer (as the number 1-4), Time Limit (20). No header row.</p>
+        </div>
+        <div class="panel you copyblock">
+          <span class="label">You — Gimkit version (note the different format!)</span>
+          <p class="prompt-text">Same 20 questions as a Gimkit CSV. Columns: Question, Correct Answer, Incorrect Answer 1, Incorrect Answer 2, Incorrect Answer 3 — the correct answer is its own text column, not a number.</p>
+        </div>
+        <div class="panel claude">
+          <span class="label">Then</span>
+          <p>Import via <a href="https://help.blooket.com/hc/en-us/articles/16002377931543-How-to-Import-Questions-from-a-Spreadsheet-into-Blooket" target="_blank" rel="noopener">Blooket's CSV import</a> or <a href="https://help.gimkit.com/en/article/create-a-kit-with-a-csv-file-wv72i9/" target="_blank" rel="noopener">Gimkit's CSV kit creator</a>. One study guide → four platforms in about ten minutes.</p>
+        </div>
+      </div>
+    </div>
+
+    <hr>
+
+    <h2>Beyond the games</h2>
+
+    <div class="split">
+      <div>
+        <h3>Study guides that teach, not just list</h3>
+        <div class="demo">
+          <div class="demo-title">📚 The junior-high study guide</div>
+          <div class="demo-body">
+            <div class="panel you copyblock">
+              <span class="label">You</span>
+              <p class="prompt-text">From my attached unit materials on the American Revolution, build a 2-page study guide as a Word document: (1) a "key term / why it matters" two-column table — significance, not just definitions; (2) a timeline of the 8 essential events; (3) five "explain it to a friend" short-answer practice questions; (4) a "commonly confused" box (Lexington vs. Concord, Loyalist vs. Patriot). 7th grade reading level.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h3>Interactive review, no platform needed</h3>
+        <div class="demo">
+          <div class="demo-title">🕹️ A review game as a Claude Artifact</div>
+          <div class="demo-body">
+            <div class="panel you copyblock">
+              <span class="label">You</span>
+              <p class="prompt-text">Build an interactive self-quiz artifact from my attached study guide: 20 questions, one at a time, instant feedback with a one-sentence explanation for wrong answers, score at the end with "review these topics" suggestions. Big friendly buttons, works on phones. I'll publish the link for students to use at home before the test.</p>
+            </div>
+            <div class="panel claude">
+              <span class="label">Why teachers love this</span>
+              <p>Published artifacts work for students <em>without</em> Claude accounts. Ohio tech-integration specialist Eric Curts builds practice games this way and shares them via Google Sites — see his <a href="https://www.controlaltachieve.com/2024/09/spelling-snake-using-ai-to-code.html" target="_blank" rel="noopener">Spelling Snake write-up</a>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3>One-pagers and choice boards</h3>
+    <p class="narrow">The beloved <a href="https://www.cultofpedagogy.com/one-pagers/" target="_blank" rel="noopener">one-pager</a> (Cult of Pedagogy has the definitive guide) works best with specific quadrant instructions — which Claude generates instantly: <em>"Create one-pager instructions for our Ancient Egypt unit: border = 5 key dates; top-left = a quote from a primary source + why it matters; top-right = 3 symbols with captions; bottom = one big takeaway in the student's own words. Plus a 10-point rubric."</em> Same move for choice boards: ask for a 3×3 grid tiered by difficulty, with options across writing, drawing, and speaking so every learner has a path in.</p>
+
+    <div class="callout teal">
+      <h4>Make it a routine, not a project</h4>
+      <p>Once your unit materials live in your Classroom Project, the whole review suite — Quizlet set, Blooket CSV, study guide, practice quiz artifact — is four short prompts. Teachers report this turns test-prep week from a build weekend into a coffee break. With <a href="tools.html#cowork">Cowork's scheduled tasks</a>, you can even automate "every Friday, draft a review set from this week's materials."</p>
+    </div>
+
+    <div class="btn-row">
+      <a class="btn" href="restyle.html">Next pathway: consistent look &amp; feel →</a>
+      <a class="btn ghost" href="index.html#pathways">All pathways</a>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Built with ❤️ (and Claude Code) for a great teacher. · <a href="index.html">Home</a> · <a href="tools.html">Toolbox</a> · <a href="library.html">Resource Library</a></p>
+    <p class="small">Not affiliated with or endorsed by Anthropic. Always review AI-generated materials before classroom use, and follow your district's AI and student-privacy policies.</p>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+</body>
+</html>

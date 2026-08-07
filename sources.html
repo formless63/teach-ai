@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primary Sources &amp; Lesson Ideas — Teach + AI</title>
+<meta name="description" content="Where junior-high social studies teachers find primary sources, and how Claude turns a raw document into a scaffolded, standards-aligned activity.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍎</text></svg>">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Teach<span class="spark"> + </span>AI</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="site-nav" id="nav">
+      <a href="start.html">Start Here</a>
+      <a href="index.html#pathways">Pathways</a>
+      <a href="tools.html">Toolbox</a>
+      <a href="library.html">Resource Library</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    <span class="kicker">Pathway · Social Studies</span>
+    <h1>Primary sources, without the Sunday-night scaffold-building</h1>
+    <p class="lede">The documents are already free and already digitized. What eats your weekend is the scaffolding — the questions, the vocabulary support, the translation of 1787 prose into something a 12-year-old can wrestle with. That's the part Claude does in minutes.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+
+    <div class="callout">
+      <h4>The one rule that matters</h4>
+      <p><strong>Never ask AI to find or quote a primary source from memory.</strong> Language models can misquote or invent documents. The reliable workflow — the one experienced history teachers converge on — is: get the verified text from a trusted archive below, <em>paste it into Claude</em>, and let Claude do the transformation. Sources come from archives; scaffolding comes from Claude.</p>
+    </div>
+
+    <h2>Step 1 · Get the document from a trusted archive</h2>
+    <p class="narrow">All of these are free; the first four are public domain or copy-permitted, which makes them perfect Claude feedstock.</p>
+
+    <div class="card-grid">
+      <a class="card" href="https://www.loc.gov/programs/teachers/classroom-materials/primary-source-sets/" target="_blank" rel="noopener">
+        <span class="icon">🏛️</span>
+        <h3>Library of Congress — Primary Source Sets</h3>
+        <p>Curated bundles by topic (immigration, Lincoln, the Constitution…), each with a teacher's guide. Their free <a href="https://www.loc.gov/static/programs/teachers/getting-started-with-primary-sources/documents/Primary_Source_Analysis_Tool_LOC.pdf" target="_blank" rel="noopener">Observe–Reflect–Question analysis tool</a> pairs beautifully with Claude prompts.</p>
+        <span class="go">loc.gov →</span>
+      </a>
+      <a class="card" href="https://www.docsteach.org/" target="_blank" rel="noopener">
+        <span class="icon">📜</span>
+        <h3>National Archives — DocsTeach</h3>
+        <p>13,600+ American history documents plus an activity builder. Their public-domain <a href="https://www.archives.gov/education/lessons/worksheets" target="_blank" rel="noopener">document analysis worksheets</a> come in a novice version made for younger students and ELLs.</p>
+        <span class="go">docsteach.org →</span>
+      </a>
+      <a class="card" href="https://avalon.law.yale.edu/" target="_blank" rel="noopener">
+        <span class="icon">⚖️</span>
+        <h3>Avalon Project (Yale)</h3>
+        <p>Clean, plain-text founding and legal documents — Magna Carta to modern treaties. No scaffolding at all, which is exactly why it's ideal: Claude supplies everything Avalon lacks.</p>
+        <span class="go">avalon.law.yale.edu →</span>
+      </a>
+      <a class="card" href="https://sourcebooks.fordham.edu/" target="_blank" rel="noopener">
+        <span class="icon">🌍</span>
+        <h3>Internet History Sourcebooks (Fordham)</h3>
+        <p>Ancient, Medieval, and Modern world history texts. Many use dated Victorian translations — a prime "have Claude modernize the language" use case.</p>
+        <span class="go">sourcebooks.fordham.edu →</span>
+      </a>
+      <a class="card" href="https://worldhistorycommons.org/" target="_blank" rel="noopener">
+        <span class="icon">🗺️</span>
+        <h3>World History Commons</h3>
+        <p>1,700+ annotated world-history sources, peer-reviewed OER. Paste the source <em>and</em> its scholarly annotation into Claude so the generated materials get the context right.</p>
+        <span class="go">worldhistorycommons.org →</span>
+      </a>
+      <a class="card" href="https://www.gilderlehrman.org/history-resources/curriculum/spotlights-primary-sources" target="_blank" rel="noopener">
+        <span class="icon">🇺🇸</span>
+        <h3>Gilder Lehrman — Spotlights</h3>
+        <p>Featured American-history documents with transcripts and discussion questions. Free for K-12 teachers with an account.</p>
+        <span class="go">gilderlehrman.org →</span>
+      </a>
+      <a class="card" href="https://www.inquirygroup.org/history-lessons" target="_blank" rel="noopener">
+        <span class="icon">🔍</span>
+        <h3>Digital Inquiry Group (formerly Stanford SHEG)</h3>
+        <p>160+ free "Reading Like a Historian" lessons and the famous <a href="https://www.inquirygroup.org/history-lessons/historical-thinking-chart" target="_blank" rel="noopener">Historical Thinking Chart</a> — the vocabulary that supercharges your Claude prompts (see below).</p>
+        <span class="go">inquirygroup.org →</span>
+      </a>
+      <a class="card" href="https://learninglab.si.edu/" target="_blank" rel="noopener">
+        <span class="icon">🖼️</span>
+        <h3>Smithsonian Learning Lab</h3>
+        <p>Over a million museum images and artifacts. Great for visual sources — paste an object's caption into Claude for See-Think-Wonder prompts.</p>
+        <span class="go">learninglab.si.edu →</span>
+      </a>
+    </div>
+
+    <hr>
+
+    <h2>Step 2 · Let Claude build the scaffolding</h2>
+    <p class="narrow">The magic phrase is naming the framework. Claude knows the <strong>SHEG historical thinking moves</strong> — sourcing, contextualization, corroboration, close reading — and the <strong>C3 inquiry arc</strong>. Say the words and the output shifts from recall-shaped to inquiry-shaped.</p>
+
+    <div class="demo">
+      <div class="demo-title">📜 Demo: raw document → junior-high document study <span class="chip">Sourcing &amp; close reading</span></div>
+      <div class="demo-body">
+        <div class="panel you copyblock">
+          <span class="label">You (with the document text pasted from Avalon or LOC)</span>
+          <p class="prompt-text">Below is an excerpt from George Washington's Farewell Address (1796), pasted from the Avalon Project. For my 8th grade U.S. history class:
+
+1. Create a parallel-text version: original on the left, a faithful modern-English rendering on the right, keeping 2–3 famous phrases verbatim for close reading.
+2. Write SHEG-style questions: 2 sourcing questions (who/when/why written), 2 contextualization questions, and 2 close-reading questions tied to specific lines.
+3. Add a 6-term vocabulary box with kid-friendly definitions.
+4. End with one C3 Dimension 3 task: students use two quotes as evidence for a claim about Washington's warnings.
+
+[PASTE DOCUMENT TEXT HERE]</p>
+        </div>
+        <div class="panel claude">
+          <span class="label">Claude returns</span>
+          <p>A complete two-column document study grounded in the exact text you provided — no invented quotes — with question sets organized by historical-thinking move. Ask for it as a Word file and it arrives formatted for printing.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="demo">
+      <div class="demo-title">🧺 Demo: build a Mini-Q-style DBQ from free sources <span class="chip">Document-based question</span></div>
+      <div class="demo-body">
+        <div class="panel you copyblock">
+          <span class="label">You</span>
+          <p class="prompt-text">Help me build a DBQ-style packet for 7th grade world history on the question: "Was the Silk Road more important for trading goods or trading ideas?" Structure it like a Mini-Q: a 5-minute hook activity, a one-page background essay at a 7th grade reading level, analysis questions for each of 5 documents, a bucketing organizer, and a thesis sentence frame. I will paste in 5 public-domain source excerpts I've chosen — build everything around my documents, and don't invent any sources.</p>
+        </div>
+        <div class="panel claude">
+          <span class="label">Claude returns</span>
+          <p>The full packet apparatus around your verified documents. (Note: the commercial <a href="https://www.dbqproject.com/" target="_blank" rel="noopener">DBQ Project</a> materials are copyrighted — build from public-domain sources instead, which is also better practice.)</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="demo">
+      <div class="demo-title">💡 Demo: lesson ideas aligned to the C3 inquiry model <span class="chip">Lesson planning</span></div>
+      <div class="demo-body">
+        <div class="panel you copyblock">
+          <span class="label">You (inside your Classroom Project)</span>
+          <p class="prompt-text">Build me a C3-style Inquiry Design Model blueprint for a 7th grade unit on the Columbian Exchange: one compelling question students will actually care about, 3 supporting questions, a formative task for each, a summative argument task, and a taking-informed-action idea. For sources, point me to specific collections at loc.gov, DocsTeach, or World History Commons where I can find real documents — do not quote the documents yourself. Align to [my state]'s 7th grade standards.</p>
+        </div>
+        <div class="panel claude">
+          <span class="label">Claude returns</span>
+          <p>A one-page IDM blueprint — the same template behind the hundreds of free inquiries at <a href="https://c3teachers.org/" target="_blank" rel="noopener">C3 Teachers</a> — plus pointers to where the real documents live. With the Claude for Teachers Learning Commons connector, standards alignment for your state happens automatically.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout teal">
+      <h4>More lesson-idea moves that work</h4>
+      <ul>
+        <li><strong>Corroboration practice:</strong> paste one account and ask Claude to help you find a second, conflicting perspective in the archives — then have students reconcile them.</li>
+        <li><strong>Hook generation:</strong> "Give me 5 possible openers for a lesson on the Boston Massacre: a mystery image idea, a provocative question, a quick debate, a primary-source cold read, and a role-play scenario."</li>
+        <li><strong>Historical simulations:</strong> historian Benjamin Breen documents role-play simulation activities built with AI — see <a href="https://resobscura.substack.com/p/simulating-history-with-chatgpt" target="_blank" rel="noopener">Simulating History</a>.</li>
+        <li><strong>Anticipation guides:</strong> "Write a 6-statement agree/disagree anticipation guide for our Gilder Lehrman Spotlight document."</li>
+      </ul>
+    </div>
+
+    <div class="btn-row">
+      <a class="btn" href="special-ed.html">Next pathway: adapting readings →</a>
+      <a class="btn ghost" href="library.html">All sources in the library</a>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Built with ❤️ (and Claude Code) for a great teacher. · <a href="index.html">Home</a> · <a href="tools.html">Toolbox</a> · <a href="library.html">Resource Library</a></p>
+    <p class="small">Not affiliated with or endorsed by Anthropic. Always review AI-generated materials before classroom use, and follow your district's AI and student-privacy policies.</p>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+</body>
+</html>

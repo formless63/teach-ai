@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Special Education &amp; Differentiation — Teach + AI</title>
+<meta name="description" content="Using Claude to adapt readings and assignments for special education needs: leveled text, chunking, vocabulary support, sentence frames, and UDL-aligned alternatives.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍎</text></svg>">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Teach<span class="spark"> + </span>AI</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="site-nav" id="nav">
+      <a href="start.html">Start Here</a>
+      <a href="index.html#pathways">Pathways</a>
+      <a href="tools.html">Toolbox</a>
+      <a href="library.html">Resource Library</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    <span class="kicker">Pathway · Special Education</span>
+    <h1>One reading, every reader</h1>
+    <p class="lede">Making the same lesson genuinely accessible to a student reading three grades below level used to mean rebuilding the material by hand — or not doing it at all. This is where teachers report Claude saves the most time <em>and</em> does the most good.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+
+    <div class="callout gold">
+      <h4>Privacy first, always</h4>
+      <p>Never paste IEP documents or student names into any AI tool. You don't need to: describe the need generically — "a student who reads at about a 4th grade level and benefits from chunked text and frequent checks" — and Claude has everything it needs. This also keeps you cleanly inside FERPA and district policy.</p>
+    </div>
+
+    <h2>The accommodations you can literally prompt for</h2>
+    <p class="narrow">The standard reading-assignment accommodations in IEPs map one-to-one onto things Claude can generate. This is the pathway's core insight — accommodation language <em>is</em> prompt language:</p>
+
+    <div class="table-scroll">
+    <table>
+      <tr><th>Accommodation on the IEP</th><th>What you ask Claude for</th></tr>
+      <tr><td>Reduced reading level / adjusted text</td><td>"Rewrite at approximately a 4th-5th grade reading level, keeping all key content"</td></tr>
+      <tr><td>Chunked text</td><td>"Break into 4 short sections with a subheading and 1 comprehension check after each"</td></tr>
+      <tr><td>Pre-taught vocabulary</td><td>"Add a 6-word vocabulary box at the top with kid-friendly definitions"</td></tr>
+      <tr><td>Sentence frames / starters</td><td>"Give 3 sentence frames for the written response"</td></tr>
+      <tr><td>Graphic organizers</td><td>"Create a cause-and-effect chain organizer for this passage as a printable table"</td></tr>
+      <tr><td>Reduced item count</td><td>"Cut to the 5 most essential questions, keeping one from each skill"</td></tr>
+      <tr><td>Read-aloud support</td><td>"Write a plain-language script version for read-aloud, with natural pause points marked"</td></tr>
+      <tr><td>Frequent comprehension checks</td><td>"Insert a 1-question 'stop and check' after every paragraph"</td></tr>
+    </table>
+    </div>
+
+    <hr>
+
+    <h2>The workhorse prompt: tiered versions of one reading</h2>
+
+    <div class="demo">
+      <div class="demo-title">📖 Demo: three tiers, same content, same dignity <span class="chip">Differentiation</span> <span class="chip level">Gr. 6–9</span></div>
+      <div class="demo-body">
+        <div class="panel you copyblock">
+          <span class="label">You (with your reading pasted or the file attached)</span>
+          <p class="prompt-text">Here is the textbook passage on the causes of the American Revolution my 7th graders read. Create three versions with identical core content and the same 4 boldfaced key terms:
+
+• Tier 1 (on-level, ~7th grade): lightly edited for clarity, same length.
+• Tier 2 (~5th grade level): shorter sentences, chunked into sections with subheadings, vocabulary box on top.
+• Tier 3 (~3rd-4th grade level): further simplified, chunked, a "stop and check" question after each chunk, and 3 sentence frames for the summary task.
+
+Important: all three versions must cover the same events and answer the same essential question, so every student can join the same class discussion. Keep the page layouts visually similar so no version looks like the "easy one."
+
+[PASTE PASSAGE]</p>
+        </div>
+        <div class="panel claude">
+          <span class="label">Claude returns</span>
+          <p>Three parallel readings you can print side by side. The "same discussion, same dignity" constraint is the part teachers say matters most — and Claude honors it if you state it.</p>
+        </div>
+        <div class="panel note">
+          <span class="label">Verify the level</span>
+          <p>Claude's grade-level targeting is a good approximation, not a certified measure. If you need a real number, paste the output into the free <a href="https://hub.lexile.com/" target="_blank" rel="noopener">Lexile Text Analyzer</a> to confirm the band.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="demo">
+      <div class="demo-title">🗂️ Demo: accommodate a whole assignment, not just the reading <span class="chip">IEP support</span></div>
+      <div class="demo-body">
+        <div class="panel you copyblock">
+          <span class="label">You</span>
+          <p class="prompt-text">Attached is my unit assignment: students write a paragraph comparing Athens and Sparta. Adapt it for a student who has accommodations for reduced writing demand, chunked multi-step directions, and visual supports. Keep the same learning target. Produce: (1) the directions rewritten as a numbered checklist with one action per step, (2) a Venn-diagram organizer pre-labeled with 3 category hints, (3) a paragraph frame with topic-sentence starter and transition words, and (4) a 2-sentence "what good looks like" example on a different topic (Rome vs. Carthage) so it can't be copied.</p>
+        </div>
+        <div class="panel claude">
+          <span class="label">Claude returns</span>
+          <p>A complete accommodated packet that holds the same bar for learning while lowering the barriers to showing it — the heart of accommodation done right.</p>
+        </div>
+      </div>
+    </div>
+
+    <hr>
+
+    <h2>Going deeper: UDL as your design frame</h2>
+    <p class="narrow">The <a href="https://udlguidelines.cast.org" target="_blank" rel="noopener">Universal Design for Learning guidelines</a> (CAST, v3.0) organize this work: multiple means of <strong>engagement</strong>, <strong>representation</strong>, and <strong>action &amp; expression</strong>. Claude maps onto all three — ask for the same content as leveled text + bullet summary + labeled-diagram description, or offer expression choices (essay, annotated timeline, storyboard, recorded explanation) with one rubric that covers them all. Edutopia has practical guides on <a href="https://www.edutopia.org/article/using-ai-in-universal-design-for-learning/" target="_blank" rel="noopener">AI + UDL</a> and <a href="https://www.edutopia.org/article/using-ai-tools-differentiated-instruction/" target="_blank" rel="noopener">AI for differentiated instruction</a>.</p>
+
+    <div class="callout teal">
+      <h4>Do it once, keep it forever</h4>
+      <p>Put your accommodation profile in your <a href="tools.html#projects">Classroom Project's instructions</a> — "when I ask for a Tier 3 version, that means: ~4th grade level, chunked, vocab box, stop-and-checks, sentence frames." From then on, "give me all three tiers" is the entire prompt. And when you have a whole unit folder to adapt, <a href="tools.html#cowork">Cowork</a> can run the same adaptation across every file at once.</p>
+    </div>
+
+    <h3>Further reading from the special-education community</h3>
+    <div class="resource">
+      <h4><a href="https://exceptionalchildren.org/blog/next-frontier-ai-special-education" target="_blank" rel="noopener">Council for Exceptional Children — The Next Frontier: AI in Special Education</a></h4>
+      <p>The major professional organization for special educators on where AI helps and where caution is due.</p>
+    </div>
+    <div class="resource">
+      <h4><a href="https://www.understood.org/en/articles/graphic-organizers-for-reading" target="_blank" rel="noopener">Understood.org — Graphic organizers for reading</a></h4>
+      <p>Free downloadable organizers, and a deep library on the accommodations taxonomy itself — the vocabulary that makes your prompts precise.</p>
+    </div>
+    <div class="resource">
+      <h4><a href="https://teaching.virginia.edu/collections/using-ai-to-support-students-with-disabilities" target="_blank" rel="noopener">UVA Teaching Hub — Using AI to Support Students with Disabilities</a></h4>
+      <p>A curated collection on AI as assistive technology.</p>
+    </div>
+    <div class="resource">
+      <h4><a href="https://www.aiforeducation.io/prompt-library" target="_blank" rel="noopener">AI for Education — Prompt Library</a></h4>
+      <p>A well-maintained free prompt library written for teachers (works with Claude), including tiered-activity, choice-board, and scaffolding prompts.</p>
+    </div>
+
+    <div class="btn-row">
+      <a class="btn" href="review.html">Next pathway: review materials →</a>
+      <a class="btn ghost" href="index.html#pathways">All pathways</a>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Built with ❤️ (and Claude Code) for a great teacher. · <a href="index.html">Home</a> · <a href="tools.html">Toolbox</a> · <a href="library.html">Resource Library</a></p>
+    <p class="small">Not affiliated with or endorsed by Anthropic. Always review AI-generated materials before classroom use, and follow your district's AI and student-privacy policies.</p>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+</body>
+</html>
